@@ -28,6 +28,7 @@ string PythonAgent::executeCommand(const string& command) {
     
     _pclose(pipe);
     
+    // comentario de teste 
     // Procurar por JSON válido
     size_t jsonStart = result.find("{");
     size_t jsonEnd = result.rfind("}");
